@@ -3,6 +3,7 @@ import "./styles.css";
 
 export default function App() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const resumeUrl = `${import.meta.env.BASE_URL}Navya-Nair-Resume.pdf`;
 
   return (
     <>
@@ -30,7 +31,7 @@ export default function App() {
             <p className="hero-intro">I am Navya, a computer engineering student and software developer. I enjoy building useful products and exploring where technology can help.</p>
             <div className="hero-actions">
               <a className="button button-primary" href="#work">See my projects <span aria-hidden="true">↓</span></a>
-              <a className="text-link" href="/Navya-Nair-Resume.pdf" download>Download resume <span aria-hidden="true">↓</span></a>
+              <a className="text-link" href={resumeUrl} download>Download resume <span aria-hidden="true">↓</span></a>
             </div>
             <div className="hero-proof">
               <div><strong>04</strong><small>SELECTED PROJECTS</small></div>
@@ -261,7 +262,7 @@ export default function App() {
             <h2>Let’s make something<br /><span className="serif-accent">matter.</span></h2>
             <p>Open to opportunities and thoughtful collaborations in software and practical AI.</p>
             <a className="button button-primary" href="mailto:nairnavya1809@gmail.com">Say hello <span aria-hidden="true">↗</span></a>
-            <div className="contact-links"><a href="mailto:nairnavya1809@gmail.com">nairnavya1809@gmail.com</a><a href="tel:+919167260019">+91-9167260019</a><a href="/Navya-Nair-Resume.pdf" download>Download resume</a><a href="https://www.linkedin.com/in/navyanair0918" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/navyanair0918" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+            <div className="contact-links"><a href="mailto:nairnavya1809@gmail.com">nairnavya1809@gmail.com</a><a href="tel:+919167260019">+91-9167260019</a><a href={resumeUrl} download>Download resume</a><a href="https://www.linkedin.com/in/navyanair0918" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/navyanair0918" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
           </div>
         </section>
       </main>
